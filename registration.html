@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 24px;
+      line-height: 1.4;
+    }
+
+    h1, h2 {
+      margin-bottom: 10px;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      max-width: 760px;
+      margin-bottom: 24px;
+    }
+
+    th,
+    td {
+      border: 1px solid #333;
+      padding: 8px 10px;
+      text-align: left;
+    }
+
+    form {
+      max-width: 760px;
+    }
+
+    .form-row {
+      margin-bottom: 12px;
+    }
+
+    label {
+      display: inline-block;
+      min-width: 130px;
+      vertical-align: top;
+    }
+
+    .inline-group label {
+      min-width: auto;
+      margin-right: 14px;
+    }
+
+    .buttons {
+      margin-top: 14px;
+    }
+
+    .buttons input,
+    .buttons button {
+      margin-right: 8px;
+    }
+
+    .image-submit {
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Student Table</h1>
+
+  <table>
+    <tr>
+      <th>Student Name</th>
+      <th>Email</th>
+      <th>Course</th>
+      <th>City</th>
+    </tr>
+    <tr>
+      <td>Rohit</td>
+      <td>rohit@gmail.com</td>
+      <td>BCA</td>
+      <td>Delhi</td>
+    </tr>
+    <tr>
+      <td>Priya</td>
+      <td>priya@gmail.com</td>
+      <td>BSc</td>
+      <td>Jaipur</td>
+    </tr>
+    <tr>
+      <td>Ankit</td>
+      <td>ankit@gmail.com</td>
+      <td>BTech</td>
+      <td>Mumbai</td>
+    </tr>
+  </table>
+
+  <h2>Student Registration Form</h2>
+
+  <form action="#" method="post" enctype="multipart/form-data">
+    <div class="form-row">
+      <label for="fullName">Full Name:</label>
+      <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required />
+    </div>
+
+    <div class="form-row">
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" required />
+    </div>
+
+    <div class="form-row">
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" required />
+    </div>
+
+    <div class="form-row">
+      <label for="age">Age:</label>
+      <input type="number" id="age" name="age" min="1" max="120" />
+    </div>
+
+    <div class="form-row inline-group">
+      <label>Gender:</label>
+      <label><input type="radio" name="gender" value="Male" /> Male</label>
+      <label><input type="radio" name="gender" value="Female" /> Female</label>
+    </div>
+
+    <div class="form-row inline-group">
+      <label>Skills:</label>
+      <label><input type="checkbox" name="skills" value="HTML" /> HTML</label>
+      <label><input type="checkbox" name="skills" value="CSS" /> CSS</label>
+      <label><input type="checkbox" name="skills" value="JavaScript" /> JavaScript</label>
+    </div>
+
+    <div class="form-row">
+      <label for="city">City:</label>
+      <select id="city" name="city">
+        <option value="">--Select City--</option>
+        <option value="Delhi">Delhi</option>
+        <option value="Mumbai">Mumbai</option>
+        <option value="Jaipur">Jaipur</option>
+        <option value="Indore">Indore</option>
+      </select>
+    </div>
+
+    <div class="form-row">
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" />
+    </div>
+
+    <div class="form-row">
+      <label for="photo">Upload Photo:</label>
+      <input type="file" id="photo" name="photo" />
+    </div>
+
+    <div class="form-row">
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="4" cols="30"></textarea>
+    </div>
+
+    <div class="form-row">
+      <label for="favColor">Favorite Color:</label>
+      <input type="color" id="favColor" name="favColor" />
+    </div>
+
+    <div class="form-row">
+      <label for="experience">Experience Range:</label>
+      <input type="range" id="experience" name="experience" min="0" max="10" />
+    </div>
+
+    <div class="form-row">
+      <label for="portfolio">Portfolio URL:</label>
+      <input type="url" id="portfolio" name="portfolio" placeholder="https://example.com" />
+    </div>
+
+    <div class="form-row">
+      <label for="preferredTime">Preferred Time:</label>
+      <input type="time" id="preferredTime" name="preferredTime" />
+    </div>
+
+    <div class="buttons">
+      <input type="submit" value="Submit" />
+      <input type="reset" value="Reset" />
+      <button type="button" disabled>Disabled Button</button>
+    </div>
+
+    <div class="image-submit">
+      <input type="image" src="submit.png" alt="Image Submit Button" width="130" height="40" />
+    </div>
+  </form>
+</body>
+</html>
